@@ -13,6 +13,10 @@
 
 
 <body style="text-align:center;" onload="opentab(event,'Home')">
+
+
+
+
     <div style="background-color:grey; display:inline-block; width:100%;"> <!-- this is the top stuff -->
         <header> 
             <div style="float: left;">
@@ -46,40 +50,14 @@
             <th style="font-size:100%">Some More Influential Text</th>
     </table>
 
-    <footer style="background-color: grey; text-align: left; margin: 4%;"> 
-        <table style="width:100%; margin: 5%;" >
-            <tr>
-                
-                <th><br>Tickets </th>
-                <th><br> About us </th>
-                
-            </tr>
-            <tr>
-                <td><a href="ManageTicket.html">Submit a Ticket</a></td>
-                <td><a href="">Our Reach</a></td>
-            </tr>
-            <tr>
-                <td><a href="ManageTicket.html">Edit a Ticket</a></td>
-                <td><a href="">Our Partners</a></td>
-            </tr>
-            <tr>
-                <td><a href="ManageTicket.html">Delete a ticket</a></td>
-                <td><a href="AboutUs.html">Our Cause</a></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td><a href="">Donate</a></td>
-            </tr>
-        </table>
-        <div style="text-align: center; margin:0">
-            <h4>Want to hear more?</h4>
-            <a href="">Submit an inquiry</a> <br>
-            <a href="">Signup for our newsletter</a> <br>
-            <p> Or contact us at </p>
-            <a href="">Realbusiness@business.business</a> <br>
-
-        </div>
-
-    </footer>
+    <div id="footer"> </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+    <script>
+        $(function(){
+            
+            $('#footer').load('footer.html');
+        });
+     
+</script>
 
 </body>
