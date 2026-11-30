@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> About Us </title>
+</head>
+
+
+
+
+
+
+<body style="text-align:center;" onload="opentab(event,'Home')">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+    <script>
+        $(function(){
+            $('#header').load('header.html');
+            $('#footer').load('footer.html');
+        });
+     
+    </script>
+
+    <div style="background-color:grey; display:inline-block; width:100%;"> <!-- this is the top stuff -->
+        <div id="header"></div>
+        
+
+    </div>
+
+    <h1 style="background-color: rgb(208, 208, 208); margin-left:20%; margin-right: 20%;"> Our Product </h1>
+
+
+    <table style="width:100%; align-items: center; align-self: center;">
+        
+        <tr style="width:100%">
+            
+            <th style="width:100px;height:300px;"><img src="Images/Santa.jpg" style="width:200px; height:200px;"></th>
+            <th style="width:100px;height:300px"><img src="Images/Recycling.jpg" style="width:200px; height:200px;"></th>
+        </tr>
+        <tr>
+            <th style="font-size:100%; background-color:lightgray; text-align: left; padding:0.5em;" colspan="2">Testimonies from other businesses <br> <br> <br> <br></th>
+            
+            
+    </table>
+
+    <div id="footer"></div>
+
+</body>
