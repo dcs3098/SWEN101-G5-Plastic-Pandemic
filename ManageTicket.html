@@ -13,9 +13,9 @@
 
 
 
-
 <body style="text-align:center;" onload="opentab(event,'Home')">
     
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
     <script>
         $(function(){
             $('#header').load('header.html');
@@ -32,21 +32,42 @@
 
     <h1> Manage Ticket </h1>
 
-    <p> Description about us goes here </p>
+    <p> Frequently asked questions, compiled for your convenience </p>
 
-    <table style="width:100%; background-color:rgb(183, 183, 183); align-items: center; align-self: center;">
-        
+    <img src="Images/CustomerServiceRep.jpg" style="width:100px; height:100px; align-self: center;">
+    <p style="font-size:100%; width:100%; background-color:rgb(183, 183, 183)">Ticket Questions</p>
+
+    <table style="width:100%; border: 5px solid grey; background-color:rgb(183, 183, 183); align-items: left; align-self: left;">
+
         <tr>
-            
-            <th style="width:100px;height:300px; align-items: center; align-self: center;" colspan="2"><img src="Images/Santa.jpg" style="width:300px; height:300px; align-self: center;"></th>
+            <td>Q: How do I submit a ticket?</td>
+            <td style="text-align: left;">A: You can submit a ticket by clicking the "Submit a Ticket" link in the footer.</td>
         </tr>
         <tr>
-            <th style="font-size:100%">General onsite statistics</th>
-            <th style="width:100px;height:300px"><img src="Images/Santa.jpg" style="width:300px; height:300px;"></th>
+            <td>Q: When can I expect a reply to my ticket?</td>
+            <td style="text-align: left;">A: Replies are typically sent within 24-48 hours.</td>
+        </tr>
+        <tr>
+            
+    
+    </table>
+
+        <p style="font-size:100%; width:100%; background-color:rgb(183, 183, 183)">Shipping Questions</p>
+
+    <table style="width:100%; border: 5px solid grey; background-color:rgb(183, 183, 183); align-items: left; align-self: left;">
+
+        <tr>
+            <td>Q: When will my order be shipped?</td>
+            <td style="text-align: left;">A: Orders are typically shipped within 1-2 business years.</td>
+        </tr>
+        <tr>
+            <td>Q: What if a shipment is damaged?</td>
+            <td style="text-align: left;">A: Unfortunately, we cannot replace damaged items.</td>
+        </tr>
+        <tr>
             
     </table>
 
     <div id="footer"></div>
 
 </body>
-
