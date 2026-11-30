@@ -5,6 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> FAQ </title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.2/jquery.min.js"></script>
+    <script>
+        $(function(){
+            $('#header').load('header.html');
+            $('#footer').load('footer.html');
+        });
+     
+    </script>
 </head>
 
 
@@ -14,15 +22,7 @@
 
 <body style="text-align:center;" onload="opentab(event,'Home')">
     <div style="background-color:grey; display:inline-block; width:100%;"> <!-- this is the top stuff -->
-        <header> 
-            <div style="float: left;">
-                <a href="FAQ.html"><button class="tablink"> FAQ </button></a>
-                <button class="tablink"> Donate </button>
-            </div>
-            
-            <div style="margin:0 auto; width:100px; text-align: center;">Plastic Pandemic </div>
-        <marquee style="background-color: lightgray;" behavior="scroll"> insert really intentionally annoying advertisement :D </marquee>
-        </header>
+        <div id="header"></div>
         
 
     </div>
@@ -65,40 +65,6 @@
             
     </table>
 
-    <footer style="background-color: grey; text-align: left; margin: 4%;"> 
-        <table style="width:100%; margin: 5%;" >
-            <tr>
-                
-                <th><br>Tickets </th>
-                <th><br> About us </th>
-                
-            </tr>
-            <tr>
-                <td><a href="">Submit a Ticket</a></td>
-                <td><a href="">Our Reach</a></td>
-            </tr>
-            <tr>
-                <td><a href="">Edit a Ticket</a></td>
-                <td><a href="">Our Partners</a></td>
-            </tr>
-            <tr>
-                <td><a href="">Delete a ticket</a></td>
-                <td><a href="">Our Cause</a></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td><a href="">Donate</a></td>
-            </tr>
-        </table>
-        <div style="text-align: center; margin:0">
-            <h4>Want to hear more?</h4>
-            <a href="">Submit an inquiry</a> <br>
-            <a href="">Signup for our newsletter</a> <br>
-            <p> Or contact us at </p>
-            <a href="">Realbusiness@business.business</a> <br>
-
-        </div>
-
-    </footer>
+    <div id="footer"></div>
 
 </body>
